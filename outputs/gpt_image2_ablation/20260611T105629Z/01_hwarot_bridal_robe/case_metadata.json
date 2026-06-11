@@ -1,0 +1,21 @@
+{
+  "case": {
+    "id": "01_hwarot_bridal_robe",
+    "domain": "rare traditional clothing",
+    "hypothesis": "Text-only generation may collapse into a generic hanbok or wedding dress, while a reference image should improve the ceremonial robe silhouette, sleeve width, color blocking, and embroidery placement.",
+    "text_prompt": "Generate a photorealistic front-facing museum catalog image of a Korean hwarot bridal robe from the Joseon dynasty mounted on a minimal display stand, with the sleeves extended horizontally. The robe should have a red silk body, very wide cream-colored sleeve ends, vertical blue, yellow, and red trim bands near the cuffs, dense multicolor floral and bird embroidery on the chest and front panels, gold-thread details, a straight unfitted ceremonial silhouette, and a neutral white studio background.",
+    "reference_images": [
+      {
+        "commons_file": "Bride's Robe (Hwalot), 27.977.4.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Bride%27s_Robe_(Hwalot),_27.977.4.jpg",
+        "license": "No known copyright restrictions / public domain metadata on Wikimedia Commons",
+        "attribution": "Brooklyn Museum Collection, unknown author"
+      }
+    ]
+  },
+  "reference_paths": [
+    "/Users/hyukkyukang/Documents/VisualContextGeneration/data/reference_images/01_hwarot_bridal_robe_ref01.jpg"
+  ],
+  "text_only_prompt": "Generate a photorealistic front-facing museum catalog image of a Korean hwarot bridal robe from the Joseon dynasty mounted on a minimal display stand, with the sleeves extended horizontally. The robe should have a red silk body, very wide cream-colored sleeve ends, vertical blue, yellow, and red trim bands near the cuffs, dense multicolor floral and bird embroidery on the chest and front panels, gold-thread details, a straight unfitted ceremonial silhouette, and a neutral white studio background.",
+  "reference_aided_prompt": "Generate a photorealistic front-facing museum catalog image of a Korean hwarot bridal robe from the Joseon dynasty mounted on a minimal display stand, with the sleeves extended horizontally. The robe should have a red silk body, very wide cream-colored sleeve ends, vertical blue, yellow, and red trim bands near the cuffs, dense multicolor floral and bird embroidery on the chest and front panels, gold-thread details, a straight unfitted ceremonial silhouette, and a neutral white studio background.\n\nUse the attached image as a visual reference for structure, layout, proportions, material appearance, and domain-specific visual details while following the prompt. Do not copy visible watermarks, source captions, brand logos, website UI text, or unrelated readable text. Task-relevant generic labels, legends, and callouts may be recreated when the prompt asks for them."
+}

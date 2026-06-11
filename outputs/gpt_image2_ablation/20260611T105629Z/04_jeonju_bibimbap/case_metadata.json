@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": "04_jeonju_bibimbap",
+    "domain": "regional food layout",
+    "hypothesis": "Text-only generation may produce generic mixed rice, wrong side dishes, or an incoherent tabletop arrangement, while a reference image should improve the bowl composition, banchan layout, ingredient separation, and restaurant-table context.",
+    "text_prompt": "Generate a realistic restaurant-table food photograph of Jeonju bibimbap before mixing, served in a metal bowl with small banchan dishes arranged around it. The bibimbap should include white rice underneath, a raw egg yolk near the center, separated colorful toppings such as spinach, bean sprouts, carrot, cucumber or zucchini, mushrooms, beef, gochujang, sesame seeds, and strips of seaweed, with soup bowls, chopsticks, and small patterned side-dish bowls on a wooden table.",
+    "reference_images": [
+      {
+        "commons_file": "Bibimbap with side dishes.jpg",
+        "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Bibimbap_with_side_dishes.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Bibimbap_with_side_dishes.jpg",
+        "license": "GFDL and CC BY-SA licenses on Wikimedia Commons",
+        "attribution": "Johannes Barre iGEL"
+      }
+    ]
+  },
+  "reference_paths": [
+    "/Users/hyukkyukang/Documents/VisualContextGeneration/data/reference_images/04_jeonju_bibimbap_ref01.jpg"
+  ],
+  "text_only_prompt": "Generate a realistic restaurant-table food photograph of Jeonju bibimbap before mixing, served in a metal bowl with small banchan dishes arranged around it. The bibimbap should include white rice underneath, a raw egg yolk near the center, separated colorful toppings such as spinach, bean sprouts, carrot, cucumber or zucchini, mushrooms, beef, gochujang, sesame seeds, and strips of seaweed, with soup bowls, chopsticks, and small patterned side-dish bowls on a wooden table.",
+  "reference_aided_prompt": "Generate a realistic restaurant-table food photograph of Jeonju bibimbap before mixing, served in a metal bowl with small banchan dishes arranged around it. The bibimbap should include white rice underneath, a raw egg yolk near the center, separated colorful toppings such as spinach, bean sprouts, carrot, cucumber or zucchini, mushrooms, beef, gochujang, sesame seeds, and strips of seaweed, with soup bowls, chopsticks, and small patterned side-dish bowls on a wooden table.\n\nUse the attached image as a visual reference for structure, layout, proportions, material appearance, and domain-specific visual details while following the prompt. Do not copy visible watermarks, source captions, brand logos, website UI text, or unrelated readable text. Task-relevant generic labels, legends, and callouts may be recreated when the prompt asks for them."
+}

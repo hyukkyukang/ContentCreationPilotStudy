@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": "05_dancheong_eaves",
+    "domain": "architectural ornament",
+    "hypothesis": "Text-only generation may produce generic East Asian temple decoration, while a reference image should improve the Korean dancheong color bands, rafter orientation, bracket geometry, and painted motif rhythm.",
+    "text_prompt": "Generate a realistic upward-looking architectural close-up under Korean Buddhist temple eaves. The image should show painted wooden rafters and beams with Korean dancheong decoration, green-blue base paint, red and orange stripe bands, lotus-like floral motifs, curled bracket-end ornaments, layered roof supports, aged wood texture, and a compressed perspective looking along several parallel beams.",
+    "reference_images": [
+      {
+        "commons_file": "Korea-Seoul-Buddhist temple-dancheong-01.jpg",
+        "download_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Korea-Seoul-Buddhist_temple-dancheong-01.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Korea-Seoul-Buddhist_temple-dancheong-01.jpg",
+        "license": "CC BY 2.0 on Wikimedia Commons",
+        "attribution": "Matt Scott"
+      }
+    ]
+  },
+  "reference_paths": [
+    "/Users/hyukkyukang/Documents/VisualContextGeneration/data/reference_images/05_dancheong_eaves_ref01.jpg"
+  ],
+  "text_only_prompt": "Generate a realistic upward-looking architectural close-up under Korean Buddhist temple eaves. The image should show painted wooden rafters and beams with Korean dancheong decoration, green-blue base paint, red and orange stripe bands, lotus-like floral motifs, curled bracket-end ornaments, layered roof supports, aged wood texture, and a compressed perspective looking along several parallel beams.",
+  "reference_aided_prompt": "Generate a realistic upward-looking architectural close-up under Korean Buddhist temple eaves. The image should show painted wooden rafters and beams with Korean dancheong decoration, green-blue base paint, red and orange stripe bands, lotus-like floral motifs, curled bracket-end ornaments, layered roof supports, aged wood texture, and a compressed perspective looking along several parallel beams.\n\nUse the attached image as a visual reference for structure, layout, proportions, material appearance, and domain-specific visual details while following the prompt. Do not copy visible watermarks, source captions, brand logos, website UI text, or unrelated readable text. Task-relevant generic labels, legends, and callouts may be recreated when the prompt asks for them."
+}

@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": "08_dry_powder_inhalers",
+    "domain": "product design silhouette",
+    "hypothesis": "Text-only generation may make generic inhalers or merge device types, while a reference image should improve the distinct silhouettes of multiple dry-powder inhaler devices, including cylindrical, disk-shaped, and rectangular forms.",
+    "text_prompt": "Generate a clean slightly top-down studio product photograph of three different dry-powder inhaler devices arranged in a horizontal row on a white surface. The left device should be a small upright cylindrical inhaler with a red ridged base, the center device should be a round disk-shaped inhaler with a dark central circular panel and ribbed curved lower edge, and the right device should be a white rounded rectangular inhaler with a vent grille, red button, and curved sliding cover.",
+    "reference_images": [
+      {
+        "commons_file": "Dry powder inhalers.jpg",
+        "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Dry_powder_inhalers.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Dry_powder_inhalers.jpg",
+        "license": "CC BY-SA 4.0 on Wikimedia Commons",
+        "attribution": "BrettMontgomery"
+      }
+    ]
+  },
+  "reference_paths": [
+    "/Users/hyukkyukang/Documents/VisualContextGeneration/data/reference_images/08_dry_powder_inhalers_ref01.jpg"
+  ],
+  "text_only_prompt": "Generate a clean slightly top-down studio product photograph of three different dry-powder inhaler devices arranged in a horizontal row on a white surface. The left device should be a small upright cylindrical inhaler with a red ridged base, the center device should be a round disk-shaped inhaler with a dark central circular panel and ribbed curved lower edge, and the right device should be a white rounded rectangular inhaler with a vent grille, red button, and curved sliding cover.",
+  "reference_aided_prompt": "Generate a clean slightly top-down studio product photograph of three different dry-powder inhaler devices arranged in a horizontal row on a white surface. The left device should be a small upright cylindrical inhaler with a red ridged base, the center device should be a round disk-shaped inhaler with a dark central circular panel and ribbed curved lower edge, and the right device should be a white rounded rectangular inhaler with a vent grille, red button, and curved sliding cover.\n\nUse the attached image as a visual reference for structure, layout, proportions, material appearance, and domain-specific visual details while following the prompt. Do not copy visible watermarks, source captions, brand logos, website UI text, or unrelated readable text. Task-relevant generic labels, legends, and callouts may be recreated when the prompt asks for them."
+}

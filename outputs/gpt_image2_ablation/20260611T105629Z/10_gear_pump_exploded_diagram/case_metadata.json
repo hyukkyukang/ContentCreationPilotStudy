@@ -1,0 +1,23 @@
+{
+  "case": {
+    "id": "10_gear_pump_exploded_diagram",
+    "domain": "technical diagram style",
+    "hypothesis": "Text-only generation may make decorative pseudo-technical line art or mechanically impossible components, while a reference image should improve the exploded-view composition, gear-pump part ordering, shaft alignment, labels, and component relationships.",
+    "text_prompt": "Generate a clean technical exploded-view illustration of an external gear pump assembly on a white background. The diagram should show separated pump components aligned along assembly axes: front cover plate, multiple bolts, case seal, drive gear, idler gear, pump housing with suction and pressure ports, bushings, mounting flange, circular seal, and a long drive shaft. Use simple shaded technical-rendering style with clear callout labels and leader lines.",
+    "reference_images": [
+      {
+        "commons_file": "Gear pump exploded.png",
+        "local_file": "data/reference_images/10_gear_pump_exploded_diagram_ref01.png",
+        "local_source_file": "data/reference_sources/10_gear_pump_exploded_diagram_ref01.svg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Gear_pump_exploded.png",
+        "license": "Local SVG derivative created for this experiment, based on the open-license gear-pump exploded-diagram reference from Wikimedia Commons; source page lists GFDL and CC BY-SA 3.0",
+        "attribution": "Duk / local derivative for VisualContextGeneration"
+      }
+    ]
+  },
+  "reference_paths": [
+    "/Users/hyukkyukang/Documents/VisualContextGeneration/data/reference_images/10_gear_pump_exploded_diagram_ref01.png"
+  ],
+  "text_only_prompt": "Generate a clean technical exploded-view illustration of an external gear pump assembly on a white background. The diagram should show separated pump components aligned along assembly axes: front cover plate, multiple bolts, case seal, drive gear, idler gear, pump housing with suction and pressure ports, bushings, mounting flange, circular seal, and a long drive shaft. Use simple shaded technical-rendering style with clear callout labels and leader lines.",
+  "reference_aided_prompt": "Generate a clean technical exploded-view illustration of an external gear pump assembly on a white background. The diagram should show separated pump components aligned along assembly axes: front cover plate, multiple bolts, case seal, drive gear, idler gear, pump housing with suction and pressure ports, bushings, mounting flange, circular seal, and a long drive shaft. Use simple shaded technical-rendering style with clear callout labels and leader lines.\n\nUse the attached image as a visual reference for structure, layout, proportions, material appearance, and domain-specific visual details while following the prompt. Do not copy visible watermarks, source captions, brand logos, website UI text, or unrelated readable text. Task-relevant generic labels, legends, and callouts may be recreated when the prompt asks for them."
+}

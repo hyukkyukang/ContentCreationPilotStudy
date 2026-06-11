@@ -1,0 +1,21 @@
+{
+  "case": {
+    "id": "03_watch_escapement",
+    "domain": "obscure mechanical part",
+    "hypothesis": "Text-only generation may produce decorative gears without a mechanically coherent escapement, while a reference image should improve the balance wheel, pallet fork, escape wheel, jewels, screws, and bridge geometry.",
+    "text_prompt": "Generate an extreme macro photograph looking through the open caseback of a mechanical watch movement, focused on the lever escapement area. The image should clearly show a balance wheel, hairspring, pallet fork, escape wheel teeth, ruby jewel bearings, tiny screws, polished brass gears, brushed silver bridges, layered plates, and crisp reflections from studio lighting.",
+    "reference_images": [
+      {
+        "commons_file": "Chinese movement escapement and jewels.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Chinese_movement_escapement_and_jewels.jpg",
+        "license": "CC BY-SA 3.0 / GFDL on Wikimedia Commons",
+        "attribution": "Hustvedt"
+      }
+    ]
+  },
+  "reference_paths": [
+    "/Users/hyukkyukang/Documents/VisualContextGeneration/data/reference_images/03_watch_escapement_ref01.jpg"
+  ],
+  "text_only_prompt": "Generate an extreme macro photograph looking through the open caseback of a mechanical watch movement, focused on the lever escapement area. The image should clearly show a balance wheel, hairspring, pallet fork, escape wheel teeth, ruby jewel bearings, tiny screws, polished brass gears, brushed silver bridges, layered plates, and crisp reflections from studio lighting.",
+  "reference_aided_prompt": "Generate an extreme macro photograph looking through the open caseback of a mechanical watch movement, focused on the lever escapement area. The image should clearly show a balance wheel, hairspring, pallet fork, escape wheel teeth, ruby jewel bearings, tiny screws, polished brass gears, brushed silver bridges, layered plates, and crisp reflections from studio lighting.\n\nUse the attached image as a visual reference for structure, layout, proportions, material appearance, and domain-specific visual details while following the prompt. Do not copy visible watermarks, source captions, brand logos, website UI text, or unrelated readable text. Task-relevant generic labels, legends, and callouts may be recreated when the prompt asks for them."
+}

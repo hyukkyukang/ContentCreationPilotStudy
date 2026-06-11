@@ -1,0 +1,22 @@
+{
+  "case": {
+    "id": "07_fencing_lunge",
+    "domain": "specialized sports posture",
+    "hypothesis": "Text-only generation may produce an athletic pose with incorrect fencing mechanics, while a reference image should improve the lunge posture, blade angle, mask, jacket, glove, and piste context.",
+    "text_prompt": "Generate a realistic sports photograph of two epee fencers during an indoor tournament exchange on a marked fencing piste. Both athletes should wear white fencing jackets, masks, gloves, breeches, long socks, and hold thin epee blades; the fencer on the right should be in a full attacking lunge while the opponent retreats or defends, with accurate fencing posture and visible blade alignment.",
+    "reference_images": [
+      {
+        "commons_file": "2nd Leonidas Pirgos Fencing Tournament. Lunge by the fencer on the right.jpg",
+        "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2nd_Leonidas_Pirgos_Fencing_Tournament._Lunge_by_the_fencer_on_the_right.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:2nd_Leonidas_Pirgos_Fencing_Tournament._Lunge_by_the_fencer_on_the_right.jpg",
+        "license": "CC0 1.0 public domain dedication on Wikimedia Commons",
+        "attribution": "George E. Koronaios"
+      }
+    ]
+  },
+  "reference_paths": [
+    "/Users/hyukkyukang/Documents/VisualContextGeneration/data/reference_images/07_fencing_lunge_ref01.jpg"
+  ],
+  "text_only_prompt": "Generate a realistic sports photograph of two epee fencers during an indoor tournament exchange on a marked fencing piste. Both athletes should wear white fencing jackets, masks, gloves, breeches, long socks, and hold thin epee blades; the fencer on the right should be in a full attacking lunge while the opponent retreats or defends, with accurate fencing posture and visible blade alignment.",
+  "reference_aided_prompt": "Generate a realistic sports photograph of two epee fencers during an indoor tournament exchange on a marked fencing piste. Both athletes should wear white fencing jackets, masks, gloves, breeches, long socks, and hold thin epee blades; the fencer on the right should be in a full attacking lunge while the opponent retreats or defends, with accurate fencing posture and visible blade alignment.\n\nUse the attached image as a visual reference for structure, layout, proportions, material appearance, and domain-specific visual details while following the prompt. Do not copy visible watermarks, source captions, brand logos, website UI text, or unrelated readable text. Task-relevant generic labels, legends, and callouts may be recreated when the prompt asks for them."
+}

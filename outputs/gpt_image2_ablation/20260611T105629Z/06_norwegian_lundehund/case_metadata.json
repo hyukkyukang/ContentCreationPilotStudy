@@ -1,0 +1,21 @@
+{
+  "case": {
+    "id": "06_norwegian_lundehund",
+    "domain": "rare animal breed",
+    "hypothesis": "Text-only generation may make a generic spitz-type dog, while a reference image should improve the breed-specific profile, coat distribution, wedge-shaped head, upright ears, curled tail, and compact stance.",
+    "text_prompt": "Generate a realistic field-guide style outdoor side-profile portrait of a Norwegian Lundehund standing on short grass. The dog should have a red-sable and cream coat with white markings, upright triangular ears, a wedge-shaped head, compact spitz-like body, curled tail, alert expression, slim legs, and natural daylight, with the entire dog visible in profile.",
+    "reference_images": [
+      {
+        "commons_file": "Lundehund-2003.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Lundehund-2003.jpg",
+        "license": "CC BY-SA 3.0 / GFDL on Wikimedia Commons",
+        "attribution": "Karen Elise Dahlmo"
+      }
+    ]
+  },
+  "reference_paths": [
+    "/Users/hyukkyukang/Documents/VisualContextGeneration/data/reference_images/06_norwegian_lundehund_ref01.jpg"
+  ],
+  "text_only_prompt": "Generate a realistic field-guide style outdoor side-profile portrait of a Norwegian Lundehund standing on short grass. The dog should have a red-sable and cream coat with white markings, upright triangular ears, a wedge-shaped head, compact spitz-like body, curled tail, alert expression, slim legs, and natural daylight, with the entire dog visible in profile.",
+  "reference_aided_prompt": "Generate a realistic field-guide style outdoor side-profile portrait of a Norwegian Lundehund standing on short grass. The dog should have a red-sable and cream coat with white markings, upright triangular ears, a wedge-shaped head, compact spitz-like body, curled tail, alert expression, slim legs, and natural daylight, with the entire dog visible in profile.\n\nUse the attached image as a visual reference for structure, layout, proportions, material appearance, and domain-specific visual details while following the prompt. Do not copy visible watermarks, source captions, brand logos, website UI text, or unrelated readable text. Task-relevant generic labels, legends, and callouts may be recreated when the prompt asks for them."
+}

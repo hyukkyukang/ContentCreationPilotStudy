@@ -1,0 +1,21 @@
+{
+  "case": {
+    "id": "02_schlenk_line",
+    "domain": "scientific apparatus",
+    "hypothesis": "Text-only generation may invent impossible glassware or tubing, while a reference image should improve the dual-manifold layout, stopcocks, hose routing, clamps, and vacuum-line structure.",
+    "text_prompt": "Generate a realistic close-up laboratory photo of a Schlenk line / dual vacuum-inert gas manifold mounted above a chemistry bench. The apparatus should include a long horizontal glass manifold with multiple ports, glass stopcocks or Teflon taps, rubber hoses and transparent tubing, vertical glass lines, metal clamps, pressure gauges, a vacuum trap area at one side, reagent bottles in the background, and a cluttered but safe research-lab setting.",
+    "reference_images": [
+      {
+        "commons_file": "Double vac line front view.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Double_vac_line_front_view.jpg",
+        "license": "CC BY-SA 3.0 / GFDL on Wikimedia Commons",
+        "attribution": "Polimerek"
+      }
+    ]
+  },
+  "reference_paths": [
+    "/Users/hyukkyukang/Documents/VisualContextGeneration/data/reference_images/02_schlenk_line_ref01.jpg"
+  ],
+  "text_only_prompt": "Generate a realistic close-up laboratory photo of a Schlenk line / dual vacuum-inert gas manifold mounted above a chemistry bench. The apparatus should include a long horizontal glass manifold with multiple ports, glass stopcocks or Teflon taps, rubber hoses and transparent tubing, vertical glass lines, metal clamps, pressure gauges, a vacuum trap area at one side, reagent bottles in the background, and a cluttered but safe research-lab setting.",
+  "reference_aided_prompt": "Generate a realistic close-up laboratory photo of a Schlenk line / dual vacuum-inert gas manifold mounted above a chemistry bench. The apparatus should include a long horizontal glass manifold with multiple ports, glass stopcocks or Teflon taps, rubber hoses and transparent tubing, vertical glass lines, metal clamps, pressure gauges, a vacuum trap area at one side, reagent bottles in the background, and a cluttered but safe research-lab setting.\n\nUse the attached image as a visual reference for structure, layout, proportions, material appearance, and domain-specific visual details while following the prompt. Do not copy visible watermarks, source captions, brand logos, website UI text, or unrelated readable text. Task-relevant generic labels, legends, and callouts may be recreated when the prompt asks for them."
+}

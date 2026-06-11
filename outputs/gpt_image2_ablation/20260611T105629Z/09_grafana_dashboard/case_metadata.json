@@ -1,0 +1,21 @@
+{
+  "case": {
+    "id": "09_grafana_dashboard",
+    "domain": "dense UI/dashboard layout",
+    "hypothesis": "Text-only generation may create a plausible but incoherent dashboard, while a reference image should improve panel density, grid structure, time-series chart layout, legends, dark UI hierarchy, and relative spacing.",
+    "text_prompt": "Generate a crisp screenshot-like image of a dark-mode infrastructure monitoring dashboard. It should have a black left navigation sidebar, a top toolbar with filters and time-range controls, a dense grid of many rectangular panels, multiple time-series line charts, stacked area charts, bar charts, small legends, CPU and memory metric panels, alert/status indicators, compact professional spacing, and a wide bottom traffic chart.",
+    "reference_images": [
+      {
+        "commons_file": "Grafana screenshot (2018).png",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Grafana_screenshot_(2018).png",
+        "license": "Free software screenshot licensing noted on Wikimedia Commons",
+        "attribution": "Joel Kennedy / Grafana play source"
+      }
+    ]
+  },
+  "reference_paths": [
+    "/Users/hyukkyukang/Documents/VisualContextGeneration/data/reference_images/09_grafana_dashboard_ref01.png"
+  ],
+  "text_only_prompt": "Generate a crisp screenshot-like image of a dark-mode infrastructure monitoring dashboard. It should have a black left navigation sidebar, a top toolbar with filters and time-range controls, a dense grid of many rectangular panels, multiple time-series line charts, stacked area charts, bar charts, small legends, CPU and memory metric panels, alert/status indicators, compact professional spacing, and a wide bottom traffic chart.",
+  "reference_aided_prompt": "Generate a crisp screenshot-like image of a dark-mode infrastructure monitoring dashboard. It should have a black left navigation sidebar, a top toolbar with filters and time-range controls, a dense grid of many rectangular panels, multiple time-series line charts, stacked area charts, bar charts, small legends, CPU and memory metric panels, alert/status indicators, compact professional spacing, and a wide bottom traffic chart.\n\nUse the attached image as a visual reference for structure, layout, proportions, material appearance, and domain-specific visual details while following the prompt. Do not copy visible watermarks, source captions, brand logos, website UI text, or unrelated readable text. Task-relevant generic labels, legends, and callouts may be recreated when the prompt asks for them."
+}

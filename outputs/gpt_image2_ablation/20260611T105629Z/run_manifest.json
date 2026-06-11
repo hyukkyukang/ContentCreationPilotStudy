@@ -1,0 +1,159 @@
+{
+  "run_id": "20260611T105629Z",
+  "created_at": "2026-06-11T10:56:29.471666+00:00",
+  "model": "gpt-image-2",
+  "quality": "high",
+  "size": "1024x1024",
+  "mode": "both",
+  "samples_per_condition": 1,
+  "reference_instruction": "Use the attached image as a visual reference for structure, layout, proportions, material appearance, and domain-specific visual details while following the prompt. Do not copy visible watermarks, source captions, brand logos, website UI text, or unrelated readable text. Task-relevant generic labels, legends, and callouts may be recreated when the prompt asks for them.",
+  "dry_run": false,
+  "cases": [
+    {
+      "id": "01_hwarot_bridal_robe",
+      "domain": "rare traditional clothing",
+      "hypothesis": "Text-only generation may collapse into a generic hanbok or wedding dress, while a reference image should improve the ceremonial robe silhouette, sleeve width, color blocking, and embroidery placement.",
+      "text_prompt": "Generate a photorealistic front-facing museum catalog image of a Korean hwarot bridal robe from the Joseon dynasty mounted on a minimal display stand, with the sleeves extended horizontally. The robe should have a red silk body, very wide cream-colored sleeve ends, vertical blue, yellow, and red trim bands near the cuffs, dense multicolor floral and bird embroidery on the chest and front panels, gold-thread details, a straight unfitted ceremonial silhouette, and a neutral white studio background.",
+      "reference_images": [
+        {
+          "commons_file": "Bride's Robe (Hwalot), 27.977.4.jpg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Bride%27s_Robe_(Hwalot),_27.977.4.jpg",
+          "license": "No known copyright restrictions / public domain metadata on Wikimedia Commons",
+          "attribution": "Brooklyn Museum Collection, unknown author"
+        }
+      ]
+    },
+    {
+      "id": "02_schlenk_line",
+      "domain": "scientific apparatus",
+      "hypothesis": "Text-only generation may invent impossible glassware or tubing, while a reference image should improve the dual-manifold layout, stopcocks, hose routing, clamps, and vacuum-line structure.",
+      "text_prompt": "Generate a realistic close-up laboratory photo of a Schlenk line / dual vacuum-inert gas manifold mounted above a chemistry bench. The apparatus should include a long horizontal glass manifold with multiple ports, glass stopcocks or Teflon taps, rubber hoses and transparent tubing, vertical glass lines, metal clamps, pressure gauges, a vacuum trap area at one side, reagent bottles in the background, and a cluttered but safe research-lab setting.",
+      "reference_images": [
+        {
+          "commons_file": "Double vac line front view.jpg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Double_vac_line_front_view.jpg",
+          "license": "CC BY-SA 3.0 / GFDL on Wikimedia Commons",
+          "attribution": "Polimerek"
+        }
+      ]
+    },
+    {
+      "id": "03_watch_escapement",
+      "domain": "obscure mechanical part",
+      "hypothesis": "Text-only generation may produce decorative gears without a mechanically coherent escapement, while a reference image should improve the balance wheel, pallet fork, escape wheel, jewels, screws, and bridge geometry.",
+      "text_prompt": "Generate an extreme macro photograph looking through the open caseback of a mechanical watch movement, focused on the lever escapement area. The image should clearly show a balance wheel, hairspring, pallet fork, escape wheel teeth, ruby jewel bearings, tiny screws, polished brass gears, brushed silver bridges, layered plates, and crisp reflections from studio lighting.",
+      "reference_images": [
+        {
+          "commons_file": "Chinese movement escapement and jewels.jpg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Chinese_movement_escapement_and_jewels.jpg",
+          "license": "CC BY-SA 3.0 / GFDL on Wikimedia Commons",
+          "attribution": "Hustvedt"
+        }
+      ]
+    },
+    {
+      "id": "04_jeonju_bibimbap",
+      "domain": "regional food layout",
+      "hypothesis": "Text-only generation may produce generic mixed rice, wrong side dishes, or an incoherent tabletop arrangement, while a reference image should improve the bowl composition, banchan layout, ingredient separation, and restaurant-table context.",
+      "text_prompt": "Generate a realistic restaurant-table food photograph of Jeonju bibimbap before mixing, served in a metal bowl with small banchan dishes arranged around it. The bibimbap should include white rice underneath, a raw egg yolk near the center, separated colorful toppings such as spinach, bean sprouts, carrot, cucumber or zucchini, mushrooms, beef, gochujang, sesame seeds, and strips of seaweed, with soup bowls, chopsticks, and small patterned side-dish bowls on a wooden table.",
+      "reference_images": [
+        {
+          "commons_file": "Bibimbap with side dishes.jpg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Bibimbap_with_side_dishes.jpg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Bibimbap_with_side_dishes.jpg",
+          "license": "GFDL and CC BY-SA licenses on Wikimedia Commons",
+          "attribution": "Johannes Barre iGEL"
+        }
+      ]
+    },
+    {
+      "id": "05_dancheong_eaves",
+      "domain": "architectural ornament",
+      "hypothesis": "Text-only generation may produce generic East Asian temple decoration, while a reference image should improve the Korean dancheong color bands, rafter orientation, bracket geometry, and painted motif rhythm.",
+      "text_prompt": "Generate a realistic upward-looking architectural close-up under Korean Buddhist temple eaves. The image should show painted wooden rafters and beams with Korean dancheong decoration, green-blue base paint, red and orange stripe bands, lotus-like floral motifs, curled bracket-end ornaments, layered roof supports, aged wood texture, and a compressed perspective looking along several parallel beams.",
+      "reference_images": [
+        {
+          "commons_file": "Korea-Seoul-Buddhist temple-dancheong-01.jpg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Korea-Seoul-Buddhist_temple-dancheong-01.jpg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Korea-Seoul-Buddhist_temple-dancheong-01.jpg",
+          "license": "CC BY 2.0 on Wikimedia Commons",
+          "attribution": "Matt Scott"
+        }
+      ]
+    },
+    {
+      "id": "06_norwegian_lundehund",
+      "domain": "rare animal breed",
+      "hypothesis": "Text-only generation may make a generic spitz-type dog, while a reference image should improve the breed-specific profile, coat distribution, wedge-shaped head, upright ears, curled tail, and compact stance.",
+      "text_prompt": "Generate a realistic field-guide style outdoor side-profile portrait of a Norwegian Lundehund standing on short grass. The dog should have a red-sable and cream coat with white markings, upright triangular ears, a wedge-shaped head, compact spitz-like body, curled tail, alert expression, slim legs, and natural daylight, with the entire dog visible in profile.",
+      "reference_images": [
+        {
+          "commons_file": "Lundehund-2003.jpg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Lundehund-2003.jpg",
+          "license": "CC BY-SA 3.0 / GFDL on Wikimedia Commons",
+          "attribution": "Karen Elise Dahlmo"
+        }
+      ]
+    },
+    {
+      "id": "07_fencing_lunge",
+      "domain": "specialized sports posture",
+      "hypothesis": "Text-only generation may produce an athletic pose with incorrect fencing mechanics, while a reference image should improve the lunge posture, blade angle, mask, jacket, glove, and piste context.",
+      "text_prompt": "Generate a realistic sports photograph of two epee fencers during an indoor tournament exchange on a marked fencing piste. Both athletes should wear white fencing jackets, masks, gloves, breeches, long socks, and hold thin epee blades; the fencer on the right should be in a full attacking lunge while the opponent retreats or defends, with accurate fencing posture and visible blade alignment.",
+      "reference_images": [
+        {
+          "commons_file": "2nd Leonidas Pirgos Fencing Tournament. Lunge by the fencer on the right.jpg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2nd_Leonidas_Pirgos_Fencing_Tournament._Lunge_by_the_fencer_on_the_right.jpg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:2nd_Leonidas_Pirgos_Fencing_Tournament._Lunge_by_the_fencer_on_the_right.jpg",
+          "license": "CC0 1.0 public domain dedication on Wikimedia Commons",
+          "attribution": "George E. Koronaios"
+        }
+      ]
+    },
+    {
+      "id": "08_dry_powder_inhalers",
+      "domain": "product design silhouette",
+      "hypothesis": "Text-only generation may make generic inhalers or merge device types, while a reference image should improve the distinct silhouettes of multiple dry-powder inhaler devices, including cylindrical, disk-shaped, and rectangular forms.",
+      "text_prompt": "Generate a clean slightly top-down studio product photograph of three different dry-powder inhaler devices arranged in a horizontal row on a white surface. The left device should be a small upright cylindrical inhaler with a red ridged base, the center device should be a round disk-shaped inhaler with a dark central circular panel and ribbed curved lower edge, and the right device should be a white rounded rectangular inhaler with a vent grille, red button, and curved sliding cover.",
+      "reference_images": [
+        {
+          "commons_file": "Dry powder inhalers.jpg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Dry_powder_inhalers.jpg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Dry_powder_inhalers.jpg",
+          "license": "CC BY-SA 4.0 on Wikimedia Commons",
+          "attribution": "BrettMontgomery"
+        }
+      ]
+    },
+    {
+      "id": "09_grafana_dashboard",
+      "domain": "dense UI/dashboard layout",
+      "hypothesis": "Text-only generation may create a plausible but incoherent dashboard, while a reference image should improve panel density, grid structure, time-series chart layout, legends, dark UI hierarchy, and relative spacing.",
+      "text_prompt": "Generate a crisp screenshot-like image of a dark-mode infrastructure monitoring dashboard. It should have a black left navigation sidebar, a top toolbar with filters and time-range controls, a dense grid of many rectangular panels, multiple time-series line charts, stacked area charts, bar charts, small legends, CPU and memory metric panels, alert/status indicators, compact professional spacing, and a wide bottom traffic chart.",
+      "reference_images": [
+        {
+          "commons_file": "Grafana screenshot (2018).png",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Grafana_screenshot_(2018).png",
+          "license": "Free software screenshot licensing noted on Wikimedia Commons",
+          "attribution": "Joel Kennedy / Grafana play source"
+        }
+      ]
+    },
+    {
+      "id": "10_gear_pump_exploded_diagram",
+      "domain": "technical diagram style",
+      "hypothesis": "Text-only generation may make decorative pseudo-technical line art or mechanically impossible components, while a reference image should improve the exploded-view composition, gear-pump part ordering, shaft alignment, labels, and component relationships.",
+      "text_prompt": "Generate a clean technical exploded-view illustration of an external gear pump assembly on a white background. The diagram should show separated pump components aligned along assembly axes: front cover plate, multiple bolts, case seal, drive gear, idler gear, pump housing with suction and pressure ports, bushings, mounting flange, circular seal, and a long drive shaft. Use simple shaded technical-rendering style with clear callout labels and leader lines.",
+      "reference_images": [
+        {
+          "commons_file": "Gear pump exploded.png",
+          "local_file": "data/reference_images/10_gear_pump_exploded_diagram_ref01.png",
+          "local_source_file": "data/reference_sources/10_gear_pump_exploded_diagram_ref01.svg",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Gear_pump_exploded.png",
+          "license": "Local SVG derivative created for this experiment, based on the open-license gear-pump exploded-diagram reference from Wikimedia Commons; source page lists GFDL and CC BY-SA 3.0",
+          "attribution": "Duk / local derivative for VisualContextGeneration"
+        }
+      ]
+    }
+  ]
+}
