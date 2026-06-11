@@ -29,6 +29,12 @@ ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_MANIFEST = ROOT / "experiments" / "ablation_cases.json"
 DEFAULT_REFERENCE_DIR = ROOT / "data" / "reference_images"
 DEFAULT_OUTPUT_DIR = ROOT / "outputs" / "gpt_image2_ablation"
+DEFAULT_REFERENCE_INSTRUCTION = (
+    "Use the attached image as a visual reference for structure, layout, "
+    "proportions, material appearance, and domain-specific visual details "
+    "while following the prompt. Do not copy any visible watermark, caption, "
+    "logo, or readable source text."
+)
 
 
 @dataclass(frozen=True)
@@ -134,6 +140,15 @@ def download_references(
     for case in cases:
         paths: list[Path] = []
         for index, ref in enumerate(case.get("reference_images", []), start=1):
+            local_file = ref.get("local_file")
+            if local_file:
+                path = (ROOT / local_file).resolve()
+                if not path.exists():
+                    raise RuntimeError(f"Local reference does not exist: {path}")
+                print(f"Using local reference for {case['id']}: {path}", flush=True)
+                paths.append(path)
+                continue
+
             reference = ReferenceImage(
                 case_id=case["id"],
                 index=index,
@@ -193,9 +208,13 @@ def write_json(path: Path, payload: dict[str, Any]) -> None:
         f.write("\n")
 
 
+def reference_prompt(text_prompt: str, reference_instruction: str) -> str:
+    return f"{text_prompt}\n\n{reference_instruction}"
+
+
 def generate_text_only(
     client: Any,
-    case: dict[str, Any],
+    prompt: str,
     out_path: Path,
     model: str,
     quality: str,
@@ -203,7 +222,7 @@ def generate_text_only(
 ) -> None:
     response = client.images.generate(
         model=model,
-        prompt=case["text_prompt"],
+        prompt=prompt,
         quality=quality,
         size=size,
     )
@@ -212,7 +231,8 @@ def generate_text_only(
 
 def generate_reference_aided(
     client: Any,
-    case: dict[str, Any],
+    case_id: str,
+    prompt: str,
     reference_paths: list[Path],
     out_path: Path,
     model: str,
@@ -220,14 +240,14 @@ def generate_reference_aided(
     size: str,
 ) -> None:
     if not reference_paths:
-        raise RuntimeError(f"{case['id']} has no reference images.")
+        raise RuntimeError(f"{case_id} has no reference images.")
 
     with ExitStack() as stack:
         image_files = [stack.enter_context(path.open("rb")) for path in reference_paths]
         response = client.images.edit(
             model=model,
             image=image_files,
-            prompt=case["reference_prompt"],
+            prompt=prompt,
             quality=quality,
             size=size,
         )
@@ -243,6 +263,7 @@ def run_generation(
     size: str,
     mode: str,
     samples_per_condition: int,
+    reference_instruction: str,
     dry_run: bool,
 ) -> None:
     run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
@@ -256,6 +277,7 @@ def run_generation(
         "size": size,
         "mode": mode,
         "samples_per_condition": samples_per_condition,
+        "reference_instruction": reference_instruction,
         "dry_run": dry_run,
         "cases": cases,
     }
@@ -271,12 +293,16 @@ def run_generation(
         case_id = case["id"]
         case_dir = run_dir / case_id
         references = references_by_case[case_id]
+        text_prompt = case["text_prompt"]
+        reference_aided_prompt = reference_prompt(text_prompt, reference_instruction)
 
         write_json(
             case_dir / "case_metadata.json",
             {
                 "case": case,
                 "reference_paths": [str(path) for path in references],
+                "text_only_prompt": text_prompt,
+                "reference_aided_prompt": reference_aided_prompt,
             },
         )
 
@@ -284,12 +310,21 @@ def run_generation(
             if mode in {"both", "text"}:
                 out_path = case_dir / "text_only" / f"sample_{sample_index:02d}.png"
                 print(f"Generating text-only {case_id} sample {sample_index}", flush=True)
-                generate_text_only(client, case, out_path, model, quality, size)
+                generate_text_only(client, text_prompt, out_path, model, quality, size)
 
             if mode in {"both", "reference"}:
                 out_path = case_dir / "reference_aided" / f"sample_{sample_index:02d}.png"
                 print(f"Generating reference-aided {case_id} sample {sample_index}", flush=True)
-                generate_reference_aided(client, case, references, out_path, model, quality, size)
+                generate_reference_aided(
+                    client,
+                    case_id,
+                    reference_aided_prompt,
+                    references,
+                    out_path,
+                    model,
+                    quality,
+                    size,
+                )
 
     print(f"Done. Outputs: {run_dir}", flush=True)
 
@@ -314,6 +349,11 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--overwrite-references", action="store_true")
     parser.add_argument("--skip-download", action="store_true")
     parser.add_argument("--download-delay", type=float, default=1.0)
+    parser.add_argument(
+        "--reference-instruction",
+        default=None,
+        help="Shared instruction appended to every reference-aided prompt.",
+    )
     parser.add_argument("--dry-run", action="store_true", help="Do not call OpenAI; write run metadata only.")
     return parser.parse_args()
 
@@ -326,17 +366,28 @@ def main() -> int:
     model = args.model or manifest.get("model", "gpt-image-2")
     quality = args.quality or manifest.get("quality", "high")
     size = args.size or manifest.get("size", "1024x1024")
+    reference_instruction = (
+        args.reference_instruction
+        or manifest.get("reference_instruction")
+        or DEFAULT_REFERENCE_INSTRUCTION
+    )
 
     if args.skip_download:
         references_by_case = {}
         for case in cases:
-            references_by_case[case["id"]] = [
-                reference_path(
-                    args.reference_dir,
-                    ReferenceImage(case["id"], index, ref["commons_file"], ref.get("download_url")),
-                )
-                for index, ref in enumerate(case.get("reference_images", []), start=1)
-            ]
+            paths: list[Path] = []
+            for index, ref in enumerate(case.get("reference_images", []), start=1):
+                local_file = ref.get("local_file")
+                if local_file:
+                    paths.append((ROOT / local_file).resolve())
+                else:
+                    paths.append(
+                        reference_path(
+                            args.reference_dir,
+                            ReferenceImage(case["id"], index, ref["commons_file"], ref.get("download_url")),
+                        )
+                    )
+            references_by_case[case["id"]] = paths
     else:
         references_by_case = download_references(
             cases,
@@ -370,6 +421,7 @@ def main() -> int:
         size=size,
         mode=args.mode,
         samples_per_condition=args.samples_per_condition,
+        reference_instruction=reference_instruction,
         dry_run=args.dry_run,
     )
     return 0

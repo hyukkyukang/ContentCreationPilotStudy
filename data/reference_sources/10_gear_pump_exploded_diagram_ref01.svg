@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#111"/>
+    </marker>
+    <linearGradient id="gold" x1="0" x2="1">
+      <stop offset="0" stop-color="#d7c65b"/>
+      <stop offset="0.55" stop-color="#9f982c"/>
+      <stop offset="1" stop-color="#6f6a1d"/>
+    </linearGradient>
+    <linearGradient id="blueGear" x1="0" x2="1">
+      <stop offset="0" stop-color="#86bcf6"/>
+      <stop offset="1" stop-color="#2f73bc"/>
+    </linearGradient>
+    <linearGradient id="pinkGear" x1="0" x2="1">
+      <stop offset="0" stop-color="#e98bd7"/>
+      <stop offset="1" stop-color="#b548a8"/>
+    </linearGradient>
+    <linearGradient id="shaft" x1="0" x2="1">
+      <stop offset="0" stop-color="#79d7e7"/>
+      <stop offset="1" stop-color="#1184a2"/>
+    </linearGradient>
+    <style>
+      text { font-family: Georgia, "Times New Roman", serif; font-size: 28px; fill: #111; }
+      .label { font-size: 28px; }
+      .line { stroke: #111; stroke-width: 2.2; fill: none; marker-end: url(#arrow); }
+      .axis { stroke: #b9b9b9; stroke-width: 1.8; stroke-dasharray: 7 8; fill: none; }
+      .stroke { stroke: #564b18; stroke-width: 4; }
+      .shadow { fill: #000; opacity: 0.08; }
+    </style>
+  </defs>
+
+  <rect width="1024" height="1024" fill="#fff"/>
+
+  <g transform="translate(20 126) scale(0.94)">
+  <line x1="162" y1="292" x2="792" y2="254" class="axis"/>
+  <line x1="162" y1="486" x2="790" y2="450" class="axis"/>
+
+  <!-- Long drive shaft and rear seal. -->
+  <g transform="rotate(-16 836 167)">
+    <rect x="760" y="140" width="210" height="42" rx="19" fill="url(#shaft)" stroke="#09718b" stroke-width="4"/>
+    <ellipse cx="760" cy="161" rx="14" ry="21" fill="#66c7d8" stroke="#09718b" stroke-width="4"/>
+  </g>
+  <ellipse cx="746" cy="221" rx="30" ry="37" fill="#bc2f2f" stroke="#782222" stroke-width="4"/>
+  <ellipse cx="746" cy="221" rx="18" ry="23" fill="#fff" stroke="#222" stroke-width="3"/>
+
+  <!-- Pump housing. -->
+  <path d="M575 214 C650 188 737 204 789 252 L809 512 C750 545 651 551 573 523 Z"
+        fill="url(#gold)" stroke="#625816" stroke-width="5"/>
+  <ellipse cx="605" cy="336" rx="44" ry="58" fill="#fff0aa" stroke="#6b6020" stroke-width="4"/>
+  <ellipse cx="611" cy="438" rx="41" ry="53" fill="#fff0aa" stroke="#6b6020" stroke-width="4"/>
+  <ellipse cx="681" cy="337" rx="23" ry="29" fill="#8b6529"/>
+  <ellipse cx="681" cy="443" rx="22" ry="28" fill="#8b6529"/>
+  <circle cx="746" cy="346" r="16" fill="#b7a44a" stroke="#625816" stroke-width="4"/>
+  <circle cx="747" cy="451" r="16" fill="#b7a44a" stroke="#625816" stroke-width="4"/>
+  <circle cx="777" cy="303" r="8" fill="#f7e69a"/>
+
+  <!-- Shafts through gears. -->
+  <rect x="335" y="322" width="308" height="36" rx="18" fill="#b06d2e" stroke="#78491e" stroke-width="4"/>
+  <rect x="340" y="425" width="300" height="34" rx="17" fill="#b06d2e" stroke="#78491e" stroke-width="4"/>
+
+  <!-- Gears with radial teeth. -->
+  <g transform="translate(424 326)">
+    <g fill="url(#blueGear)" stroke="#2d5f9a" stroke-width="3">
+      <circle r="58"/>
+      <g>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(0)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(22.5)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(45)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(67.5)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(90)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(112.5)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(135)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(157.5)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(180)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(202.5)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(225)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(247.5)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(270)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(292.5)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(315)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(337.5)"/>
+      </g>
+      <circle r="19" fill="#d5eaff"/>
+    </g>
+  </g>
+  <g transform="translate(431 431)">
+    <g fill="url(#pinkGear)" stroke="#8e2c83" stroke-width="3">
+      <circle r="58"/>
+      <g>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(0)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(22.5)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(45)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(67.5)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(90)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(112.5)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(135)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(157.5)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(180)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(202.5)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(225)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(247.5)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(270)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(292.5)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(315)"/>
+        <rect x="-12" y="-88" width="24" height="34" rx="3" transform="rotate(337.5)"/>
+      </g>
+      <circle r="19" fill="#f7dbef"/>
+    </g>
+  </g>
+
+  <!-- Case seal and front cover. -->
+  <path d="M270 244 C305 300 312 463 273 548" fill="none" stroke="#85432f" stroke-width="9"/>
+  <path d="M145 260 C190 230 257 250 278 305 L282 543 C239 579 174 584 130 548 L111 316 C119 294 130 274 145 260 Z"
+        fill="url(#gold)" stroke="#685c1a" stroke-width="5"/>
+  <g fill="#272727" stroke="#111" stroke-width="2">
+    <rect x="42" y="303" width="104" height="15" rx="7"/>
+    <rect x="40" y="361" width="106" height="15" rx="7"/>
+    <rect x="39" y="422" width="107" height="15" rx="7"/>
+    <rect x="40" y="481" width="105" height="15" rx="7"/>
+    <rect x="122" y="292" width="73" height="15" rx="7"/>
+    <rect x="126" y="350" width="72" height="15" rx="7"/>
+    <rect x="126" y="412" width="72" height="15" rx="7"/>
+    <rect x="124" y="471" width="72" height="15" rx="7"/>
+  </g>
+  <g fill="#f5dfa0" stroke="#685c1a" stroke-width="3">
+    <circle cx="178" cy="312" r="11"/>
+    <circle cx="184" cy="374" r="11"/>
+    <circle cx="185" cy="438" r="11"/>
+    <circle cx="177" cy="500" r="11"/>
+  </g>
+
+  <!-- Labels and leader lines. -->
+  <text x="94" y="152" class="label">Suction Port</text>
+  <path d="M246 167 L556 299" class="line"/>
+  <text x="92" y="221" class="label">Drive Gear</text>
+  <path d="M246 228 L386 300" class="line"/>
+  <text x="76" y="648" class="label">Case Seal</text>
+  <path d="M220 624 L275 456" class="line"/>
+  <text x="420" y="624" class="label">Idler Gear</text>
+  <path d="M515 595 L456 471" class="line"/>
+  <text x="721" y="110" class="label">Seal</text>
+  <path d="M772 118 L754 189" class="line"/>
+  <text x="804" y="182" class="label">Drive Shaft</text>
+  <path d="M806 192 L853 174" class="line"/>
+  <text x="768" y="362" class="label">Mounting Flange</text>
+  <path d="M772 372 L729 342" class="line"/>
+  <text x="760" y="480" class="label">Pressure Port</text>
+  <path d="M760 470 L728 450" class="line"/>
+  <text x="636" y="586" class="label">Bushings</text>
+  <path d="M650 557 L632 452" class="line"/>
+  </g>
+</svg>
