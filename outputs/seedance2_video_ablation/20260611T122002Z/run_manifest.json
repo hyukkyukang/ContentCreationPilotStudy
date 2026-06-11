@@ -1,0 +1,125 @@
+{
+  "created_at": "2026-06-11T12:20:02.003656+00:00",
+  "experiment": "seedance2_visual_reference_ablation",
+  "model": "dreamina-seedance-2-0-260128",
+  "resolution": "720p",
+  "ratio": "adaptive",
+  "duration": 5,
+  "generate_audio": false,
+  "watermark": false,
+  "return_last_frame": false,
+  "base_seed": 20260611,
+  "samples_per_condition": 1,
+  "condition": "both",
+  "execute": true,
+  "submit_only": false,
+  "download": true,
+  "parallelism": 14,
+  "cases": [
+    {
+      "id": "01a_custom_toy_astronaut",
+      "group": "character_identity",
+      "control_type": "custom_non_famous",
+      "hypothesis": "The reference image should improve toy identity consistency, visor shape, suit proportions, surface lighting, and raised-glove pose compared with text-only generation.",
+      "text_prompt": "A small white toy astronaut mascot walks across a moon-like floor, turns toward the camera, and waves with one raised glove. Keep the same figure design throughout. The video should be photorealistic toy photography with shallow depth of field, soft directional light, a glossy black visor, a white suit, chunky boots, and subtle lunar dust on the ground.",
+      "image_anchor_instruction": "Use Image 1 as a visual reference for the astronaut toy identity, black visor, white suit, raised hand pose, lighting, and moon-like surface. Preserve the figure's proportions while adding natural walking and waving motion.",
+      "reference_images": [
+        {
+          "path": "reference_images/toy_astronaut.jpg",
+          "role": "reference_image",
+          "source_page": "https://unsplash.com/photos/a-small-toy-astronaut-standing-on-the-moon-G3nTsh_nAyc"
+        }
+      ]
+    },
+    {
+      "id": "01b_buzz_lightyear",
+      "group": "character_identity",
+      "control_type": "branded_familiar_object",
+      "hypothesis": "Text-only may already benefit from model prior knowledge of Buzz Lightyear; the reference image should still improve toy-scale proportions, exact suit details, and pose stability.",
+      "text_prompt": "Buzz Lightyear from Toy Story walks across a moon-like floor, turns toward the camera, and waves with one raised glove. Keep the same character design throughout. The video should look like a real plastic action figure filmed in a small tabletop set, with the white, green, and purple space ranger suit, chest buttons, boots, and confident expression remaining consistent.",
+      "image_anchor_instruction": "Use Image 1 as a visual reference for Buzz Lightyear's toy proportions, white/green/purple suit, chest buttons, face, helmet area, boots, and raised hand pose. Preserve the character identity while adding natural walking and waving motion.",
+      "reference_images": [
+        {
+          "path": "reference_images/buzz_lightyear_loose_figure.jpg",
+          "role": "reference_image",
+          "source_page": "https://shop.mattel.com/en-ca/products/disney-and-pixar-toy-story-buzz-lightyear-action-figure-jkv15-en-ca"
+        }
+      ]
+    },
+    {
+      "id": "02a_generic_can_macro",
+      "group": "product_geometry",
+      "control_type": "generic_non_branded",
+      "hypothesis": "The reference image should improve macro composition, pull-tab geometry, condensation stability, and purple/red lighting compared with a text-only can prompt.",
+      "text_prompt": "A top-down macro product video of a cold soda can top under purple and red studio lighting. Condensation beads glisten as the camera slowly pushes in and the pull tab stays centered. Keep the view top-down; do not transition into a full side view. The circular rim, metal texture, dense water droplets, and moody colored reflections should stay coherent throughout the shot.",
+      "image_anchor_instruction": "Use Image 1 as a visual reference for the exact top-down circular can-top composition, pull-tab geometry, condensation pattern, metallic texture, and purple/red lighting.",
+      "reference_images": [
+        {
+          "path": "reference_images/product_can.jpg",
+          "role": "reference_image",
+          "source_page": "https://unsplash.com/photos/a-close-up-of-a-can-of-soda-eFCJHxNueaA"
+        }
+      ]
+    },
+    {
+      "id": "02b_pepsi_sleek_can",
+      "group": "product_geometry",
+      "control_type": "branded_familiar_object",
+      "hypothesis": "Text-only may already know Pepsi can design; the reference image should still improve tall slim can proportions, logo placement, and product-shot composition.",
+      "text_prompt": "A Pepsi sleek can rotates slowly on a clean white studio surface until the Pepsi logo faces the camera. Keep the blue metallic can, circular red-white-blue Pepsi logo, tall slim can proportions, vertical silhouette, and clean product-photography lighting consistent throughout the video.",
+      "image_anchor_instruction": "Use Image 1 as a visual reference for the Pepsi can's tall slim shape, blue metallic body, exact logo placement, white background, and frontal product-photo composition.",
+      "reference_images": [
+        {
+          "path": "reference_images/pepsi_sleek_can.jpg",
+          "role": "reference_image",
+          "source_page": "https://www.pepsicopartners.com/pepsico/en/USD/BEVERAGES/Soft-Drinks/Pepsi-%28Sleek-Can%29/p/1-JRAA8-1"
+        }
+      ]
+    },
+    {
+      "id": "03_art_studio_layout",
+      "group": "spatial_layout",
+      "control_type": "complex_scene",
+      "hypothesis": "The reference image should improve spatial stability of the room layout, object placement, skylight/window relationship, chairs, cables, easels, and mural wall during camera motion.",
+      "text_prompt": "A slow cinematic dolly shot through a colorful graffiti art studio with paintings on easels, red chairs, a skylight, a window, scattered cables, spray cans, and a bright mural wall. The camera glides forward smoothly while the studio layout remains physically consistent.",
+      "image_anchor_instruction": "Use Image 1 as a visual reference for the room layout, wall murals, easel placement, chairs, skylight, window, cables, floor objects, and industrial studio lighting. Keep objects spatially stable during the dolly shot.",
+      "reference_images": [
+        {
+          "path": "reference_images/art_studio.jpg",
+          "role": "reference_image",
+          "source_page": "https://unsplash.com/photos/assorted-color-painted-wall-with-painting-materials-koo_vYrlU_U"
+        }
+      ]
+    },
+    {
+      "id": "04_tricopter_geometry",
+      "group": "unusual_geometry",
+      "control_type": "rare_object_geometry",
+      "hypothesis": "The reference image should reduce default quadcopter drift and preserve the three-arm triangular tricopter layout, yellow rear propeller, exposed wiring, and black body.",
+      "text_prompt": "A three-rotor tricopter drone on a white lab table unfolds its arms, spins up its two black front propellers and one yellow rear propeller, then lifts off smoothly. Preserve the unusual triangular three-rotor design, exposed wiring, black central body, and top-down engineering look.",
+      "image_anchor_instruction": "Use Image 1 as a visual reference for the exact three-arm triangular layout, black body, two black front propellers, yellow rear propeller, exposed wiring, and top-down geometry.",
+      "reference_images": [
+        {
+          "path": "reference_images/tricopter_drone.jpg",
+          "role": "reference_image",
+          "source_page": "https://ardupilot.org/copter/docs/advanced-multicopter-design.html"
+        }
+      ]
+    },
+    {
+      "id": "05_paper_boat_storybook",
+      "group": "style_and_path",
+      "control_type": "illustration_scene",
+      "hypothesis": "The reference image should improve watercolor style transfer, winding stream layout, red paper boat identity, child placement, rain, and plants/rocks composition.",
+      "text_prompt": "A watercolor children's-book scene where red paper boats float down a winding rain stream while children run alongside in light rain. The stream curves through plants and rocks. Animate the water, rain, paper boats, and small character movement while preserving the soft illustrated storybook style.",
+      "image_anchor_instruction": "Use Image 1 as a visual reference for the watercolor style, red boats, winding stream path, children placement, rain, plants, rocks, and playful composition. Animate only the water, rain, boats, and small character motion.",
+      "reference_images": [
+        {
+          "path": "reference_images/paper_boat_rain_stream.jpg",
+          "role": "reference_image",
+          "source_page": "https://www.noendbooks.com/stories/the-rain-boat/"
+        }
+      ]
+    }
+  ]
+}

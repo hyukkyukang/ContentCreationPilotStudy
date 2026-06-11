@@ -1,0 +1,16 @@
+{
+  "model": "dreamina-seedance-2-0-260128",
+  "content": [
+    {
+      "type": "text",
+      "text": "A top-down macro product video of a cold soda can top under purple and red studio lighting. Condensation beads glisten as the camera slowly pushes in and the pull tab stays centered. Keep the view top-down; do not transition into a full side view. The circular rim, metal texture, dense water droplets, and moody colored reflections should stay coherent throughout the shot."
+    }
+  ],
+  "resolution": "720p",
+  "ratio": "adaptive",
+  "duration": 5,
+  "seed": 20263612,
+  "generate_audio": false,
+  "watermark": false,
+  "return_last_frame": false
+}

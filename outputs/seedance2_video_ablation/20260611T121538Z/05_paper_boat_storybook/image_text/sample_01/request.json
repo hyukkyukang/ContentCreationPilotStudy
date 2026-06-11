@@ -1,0 +1,23 @@
+{
+  "model": "dreamina-seedance-2-0-260128",
+  "content": [
+    {
+      "type": "text",
+      "text": "A watercolor children's-book scene where red paper boats float down a winding rain stream while children run alongside in light rain. The stream curves through plants and rocks. Animate the water, rain, paper boats, and small character movement while preserving the soft illustrated storybook style.\n\nUse Image 1 as a visual reference for the watercolor style, red boats, winding stream path, children placement, rain, plants, rocks, and playful composition. Animate only the water, rain, boats, and small character motion."
+    },
+    {
+      "type": "image_url",
+      "image_url": {
+        "url": "data:image/jpeg;base64,<redacted>"
+      },
+      "role": "reference_image"
+    }
+  ],
+  "resolution": "720p",
+  "ratio": "adaptive",
+  "duration": 5,
+  "seed": 20267612,
+  "generate_audio": false,
+  "watermark": false,
+  "return_last_frame": false
+}

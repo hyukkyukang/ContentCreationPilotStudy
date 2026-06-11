@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-06-11T12:18:18.065363+00:00",
+  "experiment": "seedance2_visual_reference_ablation",
+  "model": "dreamina-seedance-2-0-260128",
+  "resolution": "720p",
+  "ratio": "adaptive",
+  "duration": 5,
+  "generate_audio": false,
+  "watermark": false,
+  "return_last_frame": false,
+  "base_seed": 20260611,
+  "samples_per_condition": 1,
+  "condition": "text_only",
+  "execute": true,
+  "submit_only": true,
+  "download": true,
+  "parallelism": 1,
+  "cases": [
+    {
+      "id": "01a_custom_toy_astronaut",
+      "group": "character_identity",
+      "control_type": "custom_non_famous",
+      "hypothesis": "The reference image should improve toy identity consistency, visor shape, suit proportions, surface lighting, and raised-glove pose compared with text-only generation.",
+      "text_prompt": "A small white toy astronaut mascot walks across a moon-like floor, turns toward the camera, and waves with one raised glove. Keep the same figure design throughout. The video should be photorealistic toy photography with shallow depth of field, soft directional light, a glossy black visor, a white suit, chunky boots, and subtle lunar dust on the ground.",
+      "image_anchor_instruction": "Use Image 1 as a visual reference for the astronaut toy identity, black visor, white suit, raised hand pose, lighting, and moon-like surface. Preserve the figure's proportions while adding natural walking and waving motion.",
+      "reference_images": [
+        {
+          "path": "reference_images/toy_astronaut.jpg",
+          "role": "reference_image",
+          "source_page": "https://unsplash.com/photos/a-small-toy-astronaut-standing-on-the-moon-G3nTsh_nAyc"
+        }
+      ]
+    }
+  ]
+}

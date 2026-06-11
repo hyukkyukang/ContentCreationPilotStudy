@@ -1,0 +1,7 @@
+{
+  "case_id": "02a_generic_can_macro",
+  "condition": "text_only",
+  "sample_index": 1,
+  "seed": 20263612,
+  "error": "POST https://ark.ap-southeast.bytepluses.com/api/v3/contents/generations/tasks failed with HTTP 404: {\"error\":{\"code\":\"ModelNotOpen\",\"message\":\"Your account <redacted> has not activated the model dreamina-seedance-2-0-fast-260128. Please activate the model service in the Ark Console. Request id: 021781180178487c5f50319cb4d4388d7836967b82aebe57c4599\",\"param\":\"\",\"type\":\"Not Found\"}}"
+}

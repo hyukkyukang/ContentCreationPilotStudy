@@ -1,0 +1,29 @@
+{
+  "results": [
+    {
+      "case_id": "02a_generic_can_macro",
+      "condition": "image_text",
+      "sample_index": 1,
+      "seed": 20261612,
+      "task_id": "cgt-20260611203006-cqp5f",
+      "status": "succeeded"
+    },
+    {
+      "case_id": "03_art_studio_layout",
+      "condition": "image_text",
+      "sample_index": 1,
+      "seed": 20262612,
+      "task_id": "cgt-20260611203006-mmhj7",
+      "status": "succeeded"
+    },
+    {
+      "case_id": "04_tricopter_geometry",
+      "condition": "image_text",
+      "sample_index": 1,
+      "seed": 20263612,
+      "task_id": "cgt-20260611203006-vjggt",
+      "status": "succeeded"
+    }
+  ],
+  "failures": []
+}
