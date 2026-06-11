@@ -1,0 +1,103 @@
+{
+  "results": [],
+  "failures": [
+    {
+      "case_id": "05_paper_boat_storybook",
+      "condition": "text_only",
+      "sample_index": 1,
+      "seed": 20267612,
+      "error": "POST https://ark.ap-southeast.bytepluses.com/api/v3/contents/generations/tasks failed with HTTP 404: {\"error\":{\"code\":\"ModelNotOpen\",\"message\":\"Your account <redacted> has not activated the model dreamina-seedance-2-0-260128. Please activate the model service in the Ark Console. Request id: 021781180139157f0a583d75381f7c0a662383f3247915e113c84\",\"param\":\"\",\"type\":\"Not Found\"}}"
+    },
+    {
+      "case_id": "03_art_studio_layout",
+      "condition": "text_only",
+      "sample_index": 1,
+      "seed": 20265612,
+      "error": "POST https://ark.ap-southeast.bytepluses.com/api/v3/contents/generations/tasks failed with HTTP 404: {\"error\":{\"code\":\"ModelNotOpen\",\"message\":\"Your account <redacted> has not activated the model dreamina-seedance-2-0-260128. Please activate the model service in the Ark Console. Request id: 021781180139158337dd80e214c02e2e5c4590cd6b9313c8c1a83\",\"param\":\"\",\"type\":\"Not Found\"}}"
+    },
+    {
+      "case_id": "01b_buzz_lightyear",
+      "condition": "text_only",
+      "sample_index": 1,
+      "seed": 20262612,
+      "error": "POST https://ark.ap-southeast.bytepluses.com/api/v3/contents/generations/tasks failed with HTTP 404: {\"error\":{\"code\":\"ModelNotOpen\",\"message\":\"Your account <redacted> has not activated the model dreamina-seedance-2-0-260128. Please activate the model service in the Ark Console. Request id: 02178118013916028c256f90ee836450e608b7d1b1192f357758b\",\"param\":\"\",\"type\":\"Not Found\"}}"
+    },
+    {
+      "case_id": "01a_custom_toy_astronaut",
+      "condition": "text_only",
+      "sample_index": 1,
+      "seed": 20261612,
+      "error": "POST https://ark.ap-southeast.bytepluses.com/api/v3/contents/generations/tasks failed with HTTP 404: {\"error\":{\"code\":\"ModelNotOpen\",\"message\":\"Your account <redacted> has not activated the model dreamina-seedance-2-0-260128. Please activate the model service in the Ark Console. Request id: 021781180139149904c389cfd819598df3df498c1c521895dcdd4\",\"param\":\"\",\"type\":\"Not Found\"}}"
+    },
+    {
+      "case_id": "02a_generic_can_macro",
+      "condition": "text_only",
+      "sample_index": 1,
+      "seed": 20263612,
+      "error": "POST https://ark.ap-southeast.bytepluses.com/api/v3/contents/generations/tasks failed with HTTP 404: {\"error\":{\"code\":\"ModelNotOpen\",\"message\":\"Your account <redacted> has not activated the model dreamina-seedance-2-0-260128. Please activate the model service in the Ark Console. Request id: 02178118013915696d528c8df2143421f3e331d7739c2b162081f\",\"param\":\"\",\"type\":\"Not Found\"}}"
+    },
+    {
+      "case_id": "02b_pepsi_sleek_can",
+      "condition": "text_only",
+      "sample_index": 1,
+      "seed": 20264612,
+      "error": "POST https://ark.ap-southeast.bytepluses.com/api/v3/contents/generations/tasks failed with HTTP 404: {\"error\":{\"code\":\"ModelNotOpen\",\"message\":\"Your account <redacted> has not activated the model dreamina-seedance-2-0-260128. Please activate the model service in the Ark Console. Request id: 0217811801391518fef509893d762bd38fa7b39384b5467ec9142\",\"param\":\"\",\"type\":\"Not Found\"}}"
+    },
+    {
+      "case_id": "04_tricopter_geometry",
+      "condition": "text_only",
+      "sample_index": 1,
+      "seed": 20266612,
+      "error": "POST https://ark.ap-southeast.bytepluses.com/api/v3/contents/generations/tasks failed with HTTP 404: {\"error\":{\"code\":\"ModelNotOpen\",\"message\":\"Your account <redacted> has not activated the model dreamina-seedance-2-0-260128. Please activate the model service in the Ark Console. Request id: 02178118013915796d528c8df2143421f3e331d7739c2b19919d5\",\"param\":\"\",\"type\":\"Not Found\"}}"
+    },
+    {
+      "case_id": "01b_buzz_lightyear",
+      "condition": "image_text",
+      "sample_index": 1,
+      "seed": 20262612,
+      "error": "POST https://ark.ap-southeast.bytepluses.com/api/v3/contents/generations/tasks failed with HTTP 404: {\"error\":{\"code\":\"ModelNotOpen\",\"message\":\"Your account <redacted> has not activated the model dreamina-seedance-2-0-260128. Please activate the model service in the Ark Console. Request id: 02178118013915912014becacfaf8a37949eaec3c813975571da9\",\"param\":\"\",\"type\":\"Not Found\"}}"
+    },
+    {
+      "case_id": "02b_pepsi_sleek_can",
+      "condition": "image_text",
+      "sample_index": 1,
+      "seed": 20264612,
+      "error": "POST https://ark.ap-southeast.bytepluses.com/api/v3/contents/generations/tasks failed with HTTP 404: {\"error\":{\"code\":\"ModelNotOpen\",\"message\":\"Your account <redacted> has not activated the model dreamina-seedance-2-0-260128. Please activate the model service in the Ark Console. Request id: 0217811801391525b3fa2cdc51ddff2be86c78e2baff5d7683417\",\"param\":\"\",\"type\":\"Not Found\"}}"
+    },
+    {
+      "case_id": "04_tricopter_geometry",
+      "condition": "image_text",
+      "sample_index": 1,
+      "seed": 20266612,
+      "error": "POST https://ark.ap-southeast.bytepluses.com/api/v3/contents/generations/tasks failed with HTTP 404: {\"error\":{\"code\":\"ModelNotOpen\",\"message\":\"Your account <redacted> has not activated the model dreamina-seedance-2-0-260128. Please activate the model service in the Ark Console. Request id: 0217811801391533cb8a93f7287826a4278aac7f0d089f9a4fb33\",\"param\":\"\",\"type\":\"Not Found\"}}"
+    },
+    {
+      "case_id": "02a_generic_can_macro",
+      "condition": "image_text",
+      "sample_index": 1,
+      "seed": 20263612,
+      "error": "POST https://ark.ap-southeast.bytepluses.com/api/v3/contents/generations/tasks failed with HTTP 404: {\"error\":{\"code\":\"ModelNotOpen\",\"message\":\"Your account <redacted> has not activated the model dreamina-seedance-2-0-260128. Please activate the model service in the Ark Console. Request id: 021781180139151904c389cfd819598df3df498c1c5218922a9f1\",\"param\":\"\",\"type\":\"Not Found\"}}"
+    },
+    {
+      "case_id": "05_paper_boat_storybook",
+      "condition": "image_text",
+      "sample_index": 1,
+      "seed": 20267612,
+      "error": "POST https://ark.ap-southeast.bytepluses.com/api/v3/contents/generations/tasks failed with HTTP 404: {\"error\":{\"code\":\"ModelNotOpen\",\"message\":\"Your account <redacted> has not activated the model dreamina-seedance-2-0-260128. Please activate the model service in the Ark Console. Request id: 0217811801391595b3fa2cdc51ddff2be86c78e2baff5d76d800e\",\"param\":\"\",\"type\":\"Not Found\"}}"
+    },
+    {
+      "case_id": "03_art_studio_layout",
+      "condition": "image_text",
+      "sample_index": 1,
+      "seed": 20265612,
+      "error": "POST https://ark.ap-southeast.bytepluses.com/api/v3/contents/generations/tasks failed with HTTP 404: {\"error\":{\"code\":\"ModelNotOpen\",\"message\":\"Your account <redacted> has not activated the model dreamina-seedance-2-0-260128. Please activate the model service in the Ark Console. Request id: 021781180139156db3bb9a137825ab7489fb7012a5d616f1b300a\",\"param\":\"\",\"type\":\"Not Found\"}}"
+    },
+    {
+      "case_id": "01a_custom_toy_astronaut",
+      "condition": "image_text",
+      "sample_index": 1,
+      "seed": 20261612,
+      "error": "POST https://ark.ap-southeast.bytepluses.com/api/v3/contents/generations/tasks failed with HTTP 404: {\"error\":{\"code\":\"ModelNotOpen\",\"message\":\"Your account <redacted> has not activated the model dreamina-seedance-2-0-260128. Please activate the model service in the Ark Console. Request id: 0217811801391593c1f91f892e9aff2a902d86b047fe2425fefaf\",\"param\":\"\",\"type\":\"Not Found\"}}"
+    }
+  ]
+}

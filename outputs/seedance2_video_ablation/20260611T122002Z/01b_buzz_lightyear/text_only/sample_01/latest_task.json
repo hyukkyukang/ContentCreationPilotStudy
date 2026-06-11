@@ -1,0 +1,16 @@
+{
+  "id": "cgt-20260611202002-sklwf",
+  "model": "dreamina-seedance-2-0-260128",
+  "status": "failed",
+  "error": {
+    "code": "OutputVideoSensitiveContentDetected.PolicyViolation",
+    "message": "The request failed because the output video may be related to copyright restrictions. Request id: 02178118040285100000000000000000000ffffc0a89a601958d6"
+  },
+  "created_at": 1781180402,
+  "updated_at": 1781180543,
+  "service_tier": "default",
+  "execution_expires_after": 172800,
+  "generate_audio": false,
+  "draft": false,
+  "priority": 0
+}

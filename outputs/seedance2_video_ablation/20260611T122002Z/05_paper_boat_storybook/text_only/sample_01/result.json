@@ -1,0 +1,24 @@
+{
+  "id": "cgt-20260611202002-sn4m8",
+  "model": "dreamina-seedance-2-0-260128",
+  "status": "succeeded",
+  "content": {
+    "video_url": "<redacted: downloaded artifact stored locally>"
+  },
+  "usage": {
+    "completion_tokens": 108900,
+    "total_tokens": 108900
+  },
+  "created_at": 1781180403,
+  "updated_at": 1781180671,
+  "seed": 20267612,
+  "resolution": "720p",
+  "ratio": "16:9",
+  "duration": 5,
+  "framespersecond": 24,
+  "service_tier": "default",
+  "execution_expires_after": 172800,
+  "generate_audio": false,
+  "draft": false,
+  "priority": 0
+}

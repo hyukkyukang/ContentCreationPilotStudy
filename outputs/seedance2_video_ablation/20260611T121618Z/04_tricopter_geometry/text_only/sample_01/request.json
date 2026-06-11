@@ -1,0 +1,16 @@
+{
+  "model": "dreamina-seedance-2-0-fast-260128",
+  "content": [
+    {
+      "type": "text",
+      "text": "A three-rotor tricopter drone on a white lab table unfolds its arms, spins up its two black front propellers and one yellow rear propeller, then lifts off smoothly. Preserve the unusual triangular three-rotor design, exposed wiring, black central body, and top-down engineering look."
+    }
+  ],
+  "resolution": "720p",
+  "ratio": "adaptive",
+  "duration": 5,
+  "seed": 20266612,
+  "generate_audio": false,
+  "watermark": false,
+  "return_last_frame": false
+}

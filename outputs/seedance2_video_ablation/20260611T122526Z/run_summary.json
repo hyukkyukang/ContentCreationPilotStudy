@@ -1,0 +1,37 @@
+{
+  "results": [
+    {
+      "case_id": "02b_pepsi_sleek_can",
+      "condition": "text_only",
+      "sample_index": 1,
+      "seed": 20263612,
+      "task_id": "cgt-20260611202526-9mfp8",
+      "status": "succeeded"
+    },
+    {
+      "case_id": "03_art_studio_layout",
+      "condition": "text_only",
+      "sample_index": 1,
+      "seed": 20264612,
+      "task_id": "cgt-20260611202526-x5lx2",
+      "status": "succeeded"
+    },
+    {
+      "case_id": "02a_generic_can_macro",
+      "condition": "text_only",
+      "sample_index": 1,
+      "seed": 20262612,
+      "task_id": "cgt-20260611202526-6d6kn",
+      "status": "succeeded"
+    },
+    {
+      "case_id": "01a_custom_toy_astronaut",
+      "condition": "text_only",
+      "sample_index": 1,
+      "seed": 20261612,
+      "task_id": "cgt-20260611202526-xdxks",
+      "status": "succeeded"
+    }
+  ],
+  "failures": []
+}

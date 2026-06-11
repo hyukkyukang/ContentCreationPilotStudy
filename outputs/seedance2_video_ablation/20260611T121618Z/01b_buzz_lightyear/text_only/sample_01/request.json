@@ -1,0 +1,16 @@
+{
+  "model": "dreamina-seedance-2-0-fast-260128",
+  "content": [
+    {
+      "type": "text",
+      "text": "Buzz Lightyear from Toy Story walks across a moon-like floor, turns toward the camera, and waves with one raised glove. Keep the same character design throughout. The video should look like a real plastic action figure filmed in a small tabletop set, with the white, green, and purple space ranger suit, chest buttons, boots, and confident expression remaining consistent."
+    }
+  ],
+  "resolution": "720p",
+  "ratio": "adaptive",
+  "duration": 5,
+  "seed": 20262612,
+  "generate_audio": false,
+  "watermark": false,
+  "return_last_frame": false
+}

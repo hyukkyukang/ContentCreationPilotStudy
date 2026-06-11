@@ -56,3 +56,50 @@ outputs/gpt_image2_ablation/<run_id>/<case_id>/reference_aided/sample_01.png
 - `reference_aided` uses the Image API edit endpoint with `model="gpt-image-2"`.
 - The manifest default is `quality="high"` and `size="1024x1024"`.
 - Increase `--samples-per-condition` if you want repeated stochastic samples for a more stable comparison.
+
+# Seedance 2.0 Video Reference Ablation
+
+The Seedance experiment compares 7 video cases in two conditions:
+
+1. `text_only`: text prompt only.
+2. `image_text`: same text prompt plus one reference image.
+
+The detailed plan is in `experiments/seedance2_experiment_plan.md`, and the case manifest is `experiments/seedance2_cases.json`.
+
+## Dry Plan
+
+This writes planned requests only and does not call BytePlus:
+
+```bash
+python experiments/seedance2_video_ablation.py --samples-per-condition 1
+```
+
+## Pilot Run
+
+Use the fast model first to reduce cost and catch safety/schema issues:
+
+```bash
+export ARK_API_KEY="..."
+
+python experiments/seedance2_video_ablation.py \
+  --execute \
+  --model dreamina-seedance-2-0-fast-260128 \
+  --samples-per-condition 1
+```
+
+## Main Run
+
+```bash
+python experiments/seedance2_video_ablation.py \
+  --execute \
+  --model dreamina-seedance-2-0-260128 \
+  --samples-per-condition 3
+```
+
+Outputs are written as:
+
+```text
+outputs/seedance2_video_ablation/<run_id>/<case_id>/<condition>/sample_01/
+```
+
+Each sample directory contains the redacted request, task metadata, final result JSON, and downloaded `video.mp4` when the task succeeds. The script requires `--execute` before submitting tasks because video generation consumes credits.

@@ -1,0 +1,23 @@
+{
+  "model": "dreamina-seedance-2-0-260128",
+  "content": [
+    {
+      "type": "text",
+      "text": "A slow cinematic dolly shot through a colorful graffiti art studio with paintings on easels, red chairs, a skylight, a window, scattered cables, spray cans, and a bright mural wall. The camera glides forward smoothly while the studio layout remains physically consistent.\n\nUse Image 1 as a visual reference for the room layout, wall murals, easel placement, chairs, skylight, window, cables, floor objects, and industrial studio lighting. Keep objects spatially stable during the dolly shot."
+    },
+    {
+      "type": "image_url",
+      "image_url": {
+        "url": "data:image/jpeg;base64,<redacted>"
+      },
+      "role": "reference_image"
+    }
+  ],
+  "resolution": "720p",
+  "ratio": "adaptive",
+  "duration": 5,
+  "seed": 20265612,
+  "generate_audio": false,
+  "watermark": false,
+  "return_last_frame": false
+}
